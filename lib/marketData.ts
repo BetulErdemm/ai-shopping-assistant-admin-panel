@@ -1,0 +1,60 @@
+import { Market } from "@/types/type";
+
+export const marketData: Market[] = [
+  {
+    id: 1,
+    marketName: "Market A",
+    marketImage: "/assets/images/market.png",
+    adminName: "Admin A",
+    marketLocation: "İstanbul, Türkiye",
+    marketPhone: "123-456-7890",
+  },
+  {
+    id: 2,
+    marketName: "Market B",
+    marketImage: "/assets/images/market.png",
+    adminName: "Admin B",
+    marketLocation: "Ankara, Türkiye",
+    marketPhone: "234-567-8901",
+  },
+  {
+    id: 3,
+    marketName: "Market C",
+    marketImage: "/assets/images/market.png",
+    adminName: "Admin C",
+    marketLocation: "İzmir, Türkiye",
+    marketPhone: "345-678-9012",
+  },
+  {
+    id: 4,
+    marketName: "Market D",
+    marketImage: "/assets/images/market.png",
+    adminName: "Admin D",
+    marketLocation: "Bursa, Türkiye",
+    marketPhone: "456-789-0123",
+  },
+  {
+    id: 5,
+    marketName: "Market E",
+    marketImage: "/assets/images/market.png",
+    adminName: "Admin E",
+    marketLocation: "Antalya, Türkiye",
+    marketPhone: "567-890-1234",
+  },
+  {
+    id: 6,
+    marketName: "Market F",
+    marketImage: "/assets/images/market.png",
+    adminName: "Admin F",
+    marketLocation: "Konya, Türkiye",
+    marketPhone: "678-901-2345",
+  },
+  {
+    id: 7,
+    marketName: "Market G",
+    marketImage: "/assets/images/market.png",
+    adminName: "Admin G",
+    marketLocation: "Adana, Türkiye",
+    marketPhone: "789-012-3456",
+  },
+];
